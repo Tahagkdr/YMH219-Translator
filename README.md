@@ -1,4 +1,4 @@
-# YMH219-Translator# YMH219-Translator
+# YMH219-Translator
 
 MyMemory çeviri API'sine bağlanarak metni seçilen dile çeviren çok dilli bir Windows Forms uygulamasıdır.
 
@@ -28,9 +28,9 @@ MyMemory çeviri API'sine bağlanarak metni seçilen dile çeviren çok dilli bi
 
 ## Ekran Görüntüleri
 
-![Çeviri](ekran1.png)
+![Çeviri](ekran1.jpeg)
 
-![Çevrimdışı hata](ekran2.png)
+![Çevrimdışı hata](ekran2.jpeg)
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
